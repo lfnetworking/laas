@@ -12,6 +12,6 @@ pika==1.4.0
 psycopg2==2.9.12
 PyJWT==2.12.1
 requests==2.34.2
-pyyaml==6.0.3
+pyyaml==6.0.4
 pytz==2026.2
 mozilla-django-oidc==5.0.2
